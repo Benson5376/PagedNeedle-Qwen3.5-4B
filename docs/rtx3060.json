@@ -1,0 +1,210 @@
+{
+  "system": {
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cc": 86,
+    "driver": "555.97",
+    "cuda_driver": 12050,
+    "vram_total": 6441926656,
+    "numpy": "1.24.1",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "weight_bytes": 2645110784,
+    "python": "3.11.3"
+  },
+  "workload": {
+    "systems": "E",
+    "workload": "W1",
+    "seed": 0,
+    "count": 5,
+    "cap": 40,
+    "limit": 384,
+    "slots": 4,
+    "mib": 288,
+    "page": 16,
+    "kv": "fp32",
+    "chunk": 128,
+    "input": 394,
+    "output": 200,
+    "pages": 87
+  },
+  "measured_runs": [
+    {
+      "pair": 0,
+      "tiled": false,
+      "tokens_s": 24.763618262486034,
+      "elapsed_s": 8.076364200096577,
+      "ttft_p95_ms": 6424.402420036494,
+      "tpot_p95_ms": 130.93530256301165,
+      "preemptions": 0
+    },
+    {
+      "pair": 0,
+      "tiled": true,
+      "tokens_s": 40.59734775096433,
+      "elapsed_s": 4.926430199993774,
+      "ttft_p95_ms": 3544.5416801609094,
+      "tpot_p95_ms": 71.08431282477119,
+      "preemptions": 0
+    },
+    {
+      "pair": 1,
+      "tiled": true,
+      "tokens_s": 40.5032397947019,
+      "elapsed_s": 4.93787659984082,
+      "ttft_p95_ms": 3536.9186600204553,
+      "tpot_p95_ms": 71.88730461713978,
+      "preemptions": 0
+    },
+    {
+      "pair": 1,
+      "tiled": false,
+      "tokens_s": 24.795269181474076,
+      "elapsed_s": 8.066054800059646,
+      "ttft_p95_ms": 6388.136640097945,
+      "tpot_p95_ms": 131.056133337701,
+      "preemptions": 0
+    },
+    {
+      "pair": 2,
+      "tiled": false,
+      "tokens_s": 25.261289516719263,
+      "elapsed_s": 7.917252199957147,
+      "ttft_p95_ms": 6252.548199985175,
+      "tpot_p95_ms": 127.23895948833953,
+      "preemptions": 0
+    },
+    {
+      "pair": 2,
+      "tiled": true,
+      "tokens_s": 39.953844518987644,
+      "elapsed_s": 5.005776100093499,
+      "ttft_p95_ms": 3573.46378006041,
+      "tpot_p95_ms": 73.33044615836862,
+      "preemptions": 0
+    }
+  ],
+  "summary": {
+    "all_outputs_match": true,
+    "trace": "f329908ec831cf3f2b180968adea4edfa641758968d0682aab1d86d6146338b7",
+    "pairs": 3,
+    "base": {
+      "tokens_s": {
+        "median": 24.795269181474076,
+        "low": 24.763618262486034,
+        "high": 25.261289516719263
+      },
+      "ttft_p95_ms": {
+        "median": 6388.136640097945,
+        "low": 6252.548199985175,
+        "high": 6424.402420036494
+      },
+      "tpot_p95_ms": {
+        "median": 130.93530256301165,
+        "low": 127.23895948833953,
+        "high": 131.056133337701
+      },
+      "elapsed_s": {
+        "median": 8.066054800059646,
+        "low": 7.917252199957147,
+        "high": 8.076364200096577
+      }
+    },
+    "tiled": {
+      "tokens_s": {
+        "median": 40.5032397947019,
+        "low": 39.953844518987644,
+        "high": 40.59734775096433
+      },
+      "ttft_p95_ms": {
+        "median": 3544.5416801609094,
+        "low": 3536.9186600204553,
+        "high": 3573.46378006041
+      },
+      "tpot_p95_ms": {
+        "median": 71.88730461713978,
+        "low": 71.08431282477119,
+        "high": 73.33044615836862
+      },
+      "elapsed_s": {
+        "median": 4.93787659984082,
+        "low": 4.926430199993774,
+        "high": 5.005776100093499
+      }
+    },
+    "median_rate_ratio": 1.6335067588201106
+  },
+  "long_context": {
+    "kv": "fp32",
+    "chunk": 128,
+    "checks": {
+      "2048": {
+        "max_abs": 1.1801719665527344e-05,
+        "rel_l2": 1.5331650047301082e-06,
+        "effective_parts": 32,
+        "candidate": 32,
+        "reference": 32,
+        "passed": true
+      },
+      "4096": {
+        "max_abs": 0.00011134147644042969,
+        "rel_l2": 1.0286989891028497e-05,
+        "effective_parts": 32,
+        "candidate": 198,
+        "reference": 198,
+        "passed": true
+      },
+      "8192": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0,
+        "effective_parts": 1,
+        "candidate": 220,
+        "reference": 220,
+        "passed": true
+      }
+    }
+  },
+  "policies": {
+    "numpy": "1.26.4",
+    "runs": [
+      {
+        "system": "A",
+        "peak_allocated": 1152,
+        "peak_kv_tokens": 420,
+        "tokens_s": 44.69467902685189,
+        "preemptions": 0,
+        "matching_requests": 5
+      },
+      {
+        "system": "B",
+        "peak_allocated": 1152,
+        "peak_kv_tokens": 420,
+        "tokens_s": 42.546340624227554,
+        "preemptions": 0,
+        "matching_requests": 5
+      },
+      {
+        "system": "C",
+        "peak_allocated": 1152,
+        "peak_kv_tokens": 420,
+        "tokens_s": 41.71923203005706,
+        "preemptions": 0,
+        "matching_requests": 5
+      },
+      {
+        "system": "D",
+        "peak_allocated": 544,
+        "peak_kv_tokens": 504,
+        "tokens_s": 41.365564141216325,
+        "preemptions": 0,
+        "matching_requests": 5
+      },
+      {
+        "system": "E",
+        "peak_allocated": 544,
+        "peak_kv_tokens": 504,
+        "tokens_s": 39.773854612479276,
+        "preemptions": 0,
+        "matching_requests": 5
+      }
+    ]
+  }
+}
